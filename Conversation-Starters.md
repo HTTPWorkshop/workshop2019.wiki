@@ -2,7 +2,10 @@ Conversation starters are short (<10 minute) talks to introduce a proposal, give
 
 If you'd like to schedule one, please prepare a short presentation add a title and your name below:
 
-* Structured Headers (Mark)
-* Traffic Analysis (Tommy)
-* Partially Reliable HTTP (Roberto)
-* Generic Overlay Networks (Roberto)
+* Structured Headers (Mark Nottingham)
+* Traffic Analysis (Tommy Pauly)
+* Partially Reliable HTTP (Roberto Peon)
+* Generic Overlay Networks (Roberto Peon)
+* Client Hints (Yoav Weiss)
+* Signed Exchanges (Mike West)
+* HTTP State Tokens (Mike West)
