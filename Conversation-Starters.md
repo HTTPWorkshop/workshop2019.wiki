@@ -2,11 +2,11 @@ Conversation starters are short (<10 minute) talks to introduce a proposal, give
 
 If you'd like to schedule one, please prepare a short presentation add a title and your name below:
 
-* Structured Headers (Mark Nottingham)
+* [Structured Headers](https://httpwg.org/http-extensions/draft-ietf-httpbis-header-structure.html) (Mark Nottingham)
 * Traffic Analysis (Tommy Pauly)
 * Partially Reliable HTTP (Roberto Peon)
 * Generic Overlay Networks (Roberto Peon)
-* Client Hints (Yoav Weiss)
-* Signed Exchanges (Mike West)
-* HTTP State Tokens (Mike West)
-* hx URIs (Martin Thomson)
+* [Client Hints](https://httpwg.org/http-extensions/draft-ietf-httpbis-client-hints.html) (Yoav Weiss)
+* [Signed Exchanges](https://wicg.github.io/webpackage/draft-yasskin-http-origin-signed-responses.html) (Mike West)
+* [HTTP State Tokens](https://github.com/mikewest/http-state-tokens) (Mike West)
+* [hx URIs](https://tools.ietf.org/html/draft-thomson-http-hx-uri) (Martin Thomson)
