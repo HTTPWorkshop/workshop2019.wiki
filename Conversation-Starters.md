@@ -9,3 +9,4 @@ If you'd like to schedule one, please prepare a short presentation add a title a
 * Client Hints (Yoav Weiss)
 * Signed Exchanges (Mike West)
 * HTTP State Tokens (Mike West)
+* hx URIs (Martin Thomson)
