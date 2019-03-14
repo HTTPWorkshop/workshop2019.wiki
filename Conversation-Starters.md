@@ -10,3 +10,4 @@ If you'd like to schedule one, please prepare a short presentation add a title a
 * [Signed Exchanges](https://wicg.github.io/webpackage/draft-yasskin-http-origin-signed-responses.html) (Mike West)
 * [HTTP State Tokens](https://github.com/mikewest/http-state-tokens) (Mike West)
 * [hx URIs](https://tools.ietf.org/html/draft-thomson-http-hx-uri) (Martin Thomson)
+* H2 - the important parts (Patrick McManus)
