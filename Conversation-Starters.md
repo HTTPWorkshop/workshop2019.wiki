@@ -11,4 +11,4 @@ If you'd like to schedule one, please prepare a short presentation add a title a
 * [HTTP State Tokens](https://github.com/mikewest/http-state-tokens) (Mike West)
 * [hx URIs](https://tools.ietf.org/html/draft-thomson-http-hx-uri) (Martin Thomson)
 * H2 - the important parts (Patrick McManus)
-* Embedding decryption keys in PCAPs - Lucas Pardue
+* Embedding decryption keys in PCAPs (Lucas Pardue)
