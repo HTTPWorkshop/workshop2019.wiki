@@ -16,3 +16,4 @@ If you'd like to schedule one, please prepare a short presentation add a title a
 * Partial Post Replay (Alan Frindell)
 * Extend H2 for symmetric communication (Woo Xie)
 * HTTP retries, when and how (Willy Tarreau)
+* CDNs (Mark Nottingham)
