@@ -13,7 +13,7 @@ If you'd like to schedule one, please prepare a short presentation add a title a
 * H2 - the important parts (Patrick McManus)
 * Embedding decryption keys in PCAPs (Lucas Pardue)
 * VTest - A Low-level HTTP protocol test-tool (Poul-Henning Kamp)
-* Partial Post Replay (Alan Frindell)
+* [Partial Post Replay] (https://github.com/afrind/workshop2019/blob/master/talks/PartialPostReplay.pdf) (Alan Frindell)
 * Extend H2 for symmetric communication (Woo Xie)
 * HTTP retries, when and how (Willy Tarreau)
 * CDNs (Mark Nottingham)
