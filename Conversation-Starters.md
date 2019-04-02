@@ -9,7 +9,7 @@ If you'd like to schedule one, please prepare a short presentation add a title a
 * [x] Traffic Analysis (Tommy Pauly)
 * [x] Embedding decryption keys in PCAPs (Lucas Pardue)
 * [x] Generic Overlay Networks (Roberto Peon)
-* [ ] Intercepting QUIC (Max Hils)
+* [ ] [Intercepting QUIC](https://uploads.hi.ls/2019-04/presentation.pdf) (Max Hils)
 * [ ] [HTTP State Tokens](https://github.com/mikewest/http-state-tokens) (Mike West)
 
 ### Breaking out of Request/Response
