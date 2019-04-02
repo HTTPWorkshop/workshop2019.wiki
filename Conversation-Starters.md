@@ -2,6 +2,8 @@ Conversation starters are short (<10 minute) talks to introduce a proposal, give
 
 If you'd like to schedule one, please prepare a short presentation add a title and your name below:
 
+### Tuesday
+
 * [x] H2 - the important parts (Patrick McManus)
 * [x] [Signed Exchanges](https://wicg.github.io/webpackage/draft-yasskin-http-origin-signed-responses.html) (Mike West)
 
@@ -12,6 +14,7 @@ If you'd like to schedule one, please prepare a short presentation add a title a
 * [ ] Intercepting QUIC (Max Hils)
 * [ ] [HTTP State Tokens](https://github.com/mikewest/http-state-tokens) (Mike West)
 
+### Wednesday and Thursday
 
 * [ ] [Structured Headers](https://httpwg.org/http-extensions/draft-ietf-httpbis-header-structure.html) (Mark Nottingham)
 * [ ] [Web-compatible header value parsers](https://docs.google.com/presentation/d/15xJvznfvlG6eNiqPMdSkLAp5VAusRGI4JsTX8SdsCCA/edit) (Anne van Kesteren)
