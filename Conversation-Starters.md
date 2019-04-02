@@ -14,7 +14,6 @@ If you'd like to schedule one, please prepare a short presentation add a title a
 ### Breaking out of Request/Response
 
 * [ ] [`Prefer-Push` header](https://asbjornu.github.io/prefer-push-presentation/) (Asbjørn Ulsberg)
-* [ ] Partially Reliable HTTP (Roberto Peon)
 * [ ] Generic Overlay Networks (Roberto Peon)
 * [ ] WebSocket? (No presentation, Anne van Kesteren)
 * [ ] [hx URIs](https://tools.ietf.org/html/draft-thomson-http-hx-uri) (Martin Thomson)
@@ -24,6 +23,7 @@ If you'd like to schedule one, please prepare a short presentation add a title a
 
 ### Other
 
+* [ ] Partially Reliable HTTP (Roberto Peon)
 * [ ] [Structured Headers](https://httpwg.org/http-extensions/draft-ietf-httpbis-header-structure.html) (Mark Nottingham)
 * [ ] [Web-compatible header value parsers](https://docs.google.com/presentation/d/15xJvznfvlG6eNiqPMdSkLAp5VAusRGI4JsTX8SdsCCA/edit) (Anne van Kesteren)
 * [ ] [`SEARCH` method](https://asbjornu.github.io/search-method-presentation/) (Asbjørn Ulsberg)
