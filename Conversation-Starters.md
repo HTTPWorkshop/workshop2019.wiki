@@ -9,7 +9,7 @@ If you'd like to schedule one, please prepare a short presentation add a title a
 * [x] Traffic Analysis (Tommy Pauly)
 * [x] Embedding decryption keys in PCAPs (Lucas Pardue)
 * [x] Generic Overlay Networks (Roberto Peon)
-* [ ] [Intercepting QUIC](https://uploads.hi.ls/2019-04/presentation.pdf) (Max Hils)
+* [x] [Intercepting QUIC](https://uploads.hi.ls/2019-04/presentation.pdf) (Max Hils)
 * [ ] [HTTP State Tokens](https://github.com/mikewest/http-state-tokens) (Mike West)
 
 ### Breaking out of Request/Response
@@ -28,7 +28,7 @@ If you'd like to schedule one, please prepare a short presentation add a title a
 * [ ] [Web-compatible header value parsers](https://docs.google.com/presentation/d/15xJvznfvlG6eNiqPMdSkLAp5VAusRGI4JsTX8SdsCCA/edit) (Anne van Kesteren)
 * [ ] [`SEARCH` method](https://asbjornu.github.io/search-method-presentation/) (Asbjørn Ulsberg)
 * [ ] [Client Hints](https://httpwg.org/http-extensions/draft-ietf-httpbis-client-hints.html) (Yoav Weiss)
-* [ ] VTest - A Low-level HTTP protocol test-tool (Poul-Henning Kamp)
+* [x] VTest - A Low-level HTTP protocol test-tool (Poul-Henning Kamp)
 * [ ] CDNs (Mark Nottingham)
 * [ ] Proposal to improve end of stream detection in H2 (Willy Tarreau)
 * [ ] [Response sources](https://docs.google.com/presentation/d/1IS_O2zMCO6huqNOAIubg8OnWTduhNpjP50eYTfqklkc/edit?usp=sharing) (Anne van Kesteren)
