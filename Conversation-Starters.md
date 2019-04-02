@@ -6,9 +6,6 @@ If you'd like to schedule one, please prepare a short presentation add a title a
 
 * [x] H2 - the important parts (Patrick McManus)
 * [x] [Signed Exchanges](https://wicg.github.io/webpackage/draft-yasskin-http-origin-signed-responses.html) (Mike West)
-
-
-* [ ] [`SEARCH` method](https://asbjornu.github.io/search-method-presentation/) (Asbjørn Ulsberg)
 * [ ] Traffic Analysis (Tommy Pauly)
 * [ ] Embedding decryption keys in PCAPs (Lucas Pardue)
 * [ ] Intercepting QUIC (Max Hils)
@@ -29,6 +26,7 @@ If you'd like to schedule one, please prepare a short presentation add a title a
 * [ ] [Partial Post Replay](https://github.com/afrind/workshop2019/blob/master/talks/PartialPostReplay.pdf) (Alan Frindell)
 * [ ] HTTP retries, when and how (Willy Tarreau)
 
+* [ ] [`SEARCH` method](https://asbjornu.github.io/search-method-presentation/) (Asbjørn Ulsberg)
 * [ ] [Client Hints](https://httpwg.org/http-extensions/draft-ietf-httpbis-client-hints.html) (Yoav Weiss)
 * [ ] VTest - A Low-level HTTP protocol test-tool (Poul-Henning Kamp)
 * [ ] CDNs (Mark Nottingham)
