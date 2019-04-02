@@ -21,3 +21,4 @@ If you'd like to schedule one, please prepare a short presentation add a title a
 * [ ] [`Prefer-Push` header](https://asbjornu.github.io/prefer-push-presentation/) (Asbjørn Ulsberg)
 * [ ] [`SEARCH` method](https://asbjornu.github.io/search-method-presentation/) (Asbjørn Ulsberg)
 * [ ] Web-compatible header value parsers (Anne van Kesteren)
+* [ ] Intercepting QUIC (Max Hils)
