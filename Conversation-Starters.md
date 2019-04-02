@@ -8,13 +8,13 @@ If you'd like to schedule one, please prepare a short presentation add a title a
 * [x] [Signed Exchanges](https://wicg.github.io/webpackage/draft-yasskin-http-origin-signed-responses.html) (Mike West)
 * [ ] Traffic Analysis (Tommy Pauly)
 * [ ] Embedding decryption keys in PCAPs (Lucas Pardue)
+* [ ] Generic Overlay Networks (Roberto Peon)
 * [ ] Intercepting QUIC (Max Hils)
 * [ ] [HTTP State Tokens](https://github.com/mikewest/http-state-tokens) (Mike West)
 
 ### Breaking out of Request/Response
 
 * [ ] [`Prefer-Push` header](https://asbjornu.github.io/prefer-push-presentation/) (Asbjørn Ulsberg)
-* [ ] Generic Overlay Networks (Roberto Peon)
 * [ ] WebSocket? (No presentation, Anne van Kesteren)
 * [ ] [hx URIs](https://tools.ietf.org/html/draft-thomson-http-hx-uri) (Martin Thomson)
 * [ ] [Extending H2 for bidirectional messaging](https://www.dropbox.com/s/407ry3lf2a69yqj/http_workshop.pptx?dl=0) (Woo Xie)
