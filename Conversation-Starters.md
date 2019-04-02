@@ -8,7 +8,7 @@ If you'd like to schedule one, please prepare a short presentation add a title a
 * [x] [Signed Exchanges](https://wicg.github.io/webpackage/draft-yasskin-http-origin-signed-responses.html) (Mike West)
 * [x] Traffic Analysis (Tommy Pauly)
 * [x] Embedding decryption keys in PCAPs (Lucas Pardue)
-* [ ] Generic Overlay Networks (Roberto Peon)
+* [x] Generic Overlay Networks (Roberto Peon)
 * [ ] Intercepting QUIC (Max Hils)
 * [ ] [HTTP State Tokens](https://github.com/mikewest/http-state-tokens) (Mike West)
 
