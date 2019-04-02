@@ -20,5 +20,7 @@ If you'd like to schedule one, please prepare a short presentation add a title a
 * [ ] Proposal to improve end of stream detection in H2 (Willy Tarreau)
 * [ ] [`Prefer-Push` header](https://asbjornu.github.io/prefer-push-presentation/) (Asbjørn Ulsberg)
 * [ ] [`SEARCH` method](https://asbjornu.github.io/search-method-presentation/) (Asbjørn Ulsberg)
-* [ ] Web-compatible header value parsers (Anne van Kesteren)
+* [ ] [Web-compatible header value parsers](https://docs.google.com/presentation/d/15xJvznfvlG6eNiqPMdSkLAp5VAusRGI4JsTX8SdsCCA/edit) (Anne van Kesteren)
 * [ ] Intercepting QUIC (Max Hils)
+* [ ] [Response sources](https://docs.google.com/presentation/d/1IS_O2zMCO6huqNOAIubg8OnWTduhNpjP50eYTfqklkc/edit?usp=sharing) (Anne van Kesteren)
+* [ ] WebSocket? (No presentation, Anne van Kesteren)
