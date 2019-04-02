@@ -26,7 +26,7 @@ If you'd like to schedule one, please prepare a short presentation add a title a
 * [ ] Partially Reliable HTTP (Roberto Peon)
 * [ ] [Structured Headers](https://httpwg.org/http-extensions/draft-ietf-httpbis-header-structure.html) (Mark Nottingham)
 * [ ] [Web-compatible header value parsers](https://docs.google.com/presentation/d/15xJvznfvlG6eNiqPMdSkLAp5VAusRGI4JsTX8SdsCCA/edit) (Anne van Kesteren)
-* [ ] [`SEARCH` method](https://asbjornu.github.io/search-method-presentation/) (Asbjørn Ulsberg)
+* [x] [`SEARCH` method](https://asbjornu.github.io/search-method-presentation/) (Asbjørn Ulsberg)
 * [ ] [Client Hints](https://httpwg.org/http-extensions/draft-ietf-httpbis-client-hints.html) (Yoav Weiss)
 * [x] VTest - A Low-level HTTP protocol test-tool (Poul-Henning Kamp) https://github.com/vtest/VTest
 * [ ] CDNs (Mark Nottingham)
