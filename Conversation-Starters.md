@@ -6,7 +6,7 @@ If you'd like to schedule one, please prepare a short presentation add a title a
 
 * [x] H2 - the important parts (Patrick McManus)
 * [x] [Signed Exchanges](https://wicg.github.io/webpackage/draft-yasskin-http-origin-signed-responses.html) (Mike West)
-* [ ] Traffic Analysis (Tommy Pauly)
+* [x] Traffic Analysis (Tommy Pauly)
 * [ ] Embedding decryption keys in PCAPs (Lucas Pardue)
 * [ ] Generic Overlay Networks (Roberto Peon)
 * [ ] Intercepting QUIC (Max Hils)
