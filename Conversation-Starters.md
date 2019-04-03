@@ -21,17 +21,21 @@ If you'd like to schedule one, please prepare a short presentation add a title a
 * [x] [Partial Post Replay](https://github.com/afrind/workshop2019/blob/master/talks/PartialPostReplay.pdf) (Alan Frindell)
 * [x] HTTP retries, when and how (Willy Tarreau)
 
+
+### Headers
+
+* [ ] [`Sec-Fetch-*` HTTP request headers](https://mikewest.github.io/sec-metadata/) (Mike West)
+* [ ] [Origin Policy](https://wicg.github.io/origin-policy/) (Mike West)
+* [ ] [Structured Headers](https://httpwg.org/http-extensions/draft-ietf-httpbis-header-structure.html) (Mark Nottingham)
+* [ ] [Web-compatible header value parsers](https://docs.google.com/presentation/d/15xJvznfvlG6eNiqPMdSkLAp5VAusRGI4JsTX8SdsCCA/edit) (Anne van Kesteren)
+* [ ] [Client Hints](https://httpwg.org/http-extensions/draft-ietf-httpbis-client-hints.html) (Yoav Weiss)
+
 ### Other
 
 * [ ] Partially Reliable HTTP (Roberto Peon)
-* [ ] [Structured Headers](https://httpwg.org/http-extensions/draft-ietf-httpbis-header-structure.html) (Mark Nottingham)
-* [ ] [Web-compatible header value parsers](https://docs.google.com/presentation/d/15xJvznfvlG6eNiqPMdSkLAp5VAusRGI4JsTX8SdsCCA/edit) (Anne van Kesteren)
 * [x] [`SEARCH` method](https://asbjornu.github.io/search-method-presentation/) (Asbjørn Ulsberg)
-* [ ] [Client Hints](https://httpwg.org/http-extensions/draft-ietf-httpbis-client-hints.html) (Yoav Weiss)
 * [x] VTest - A Low-level HTTP protocol test-tool (Poul-Henning Kamp) https://github.com/vtest/VTest
 * [ ] CDNs (Mark Nottingham)
 * [ ] Proposal to improve end of stream detection in H2 (Willy Tarreau)
 * [ ] [Response sources](https://docs.google.com/presentation/d/1IS_O2zMCO6huqNOAIubg8OnWTduhNpjP50eYTfqklkc/edit?usp=sharing) (Anne van Kesteren)
-* [ ] [`Sec-Fetch-*` HTTP request headers](https://mikewest.github.io/sec-metadata/) (Mike West)
-* [ ] [Origin Policy](https://wicg.github.io/origin-policy/) (Mike West)
 * [ ] [Early Hints](https://tools.ietf.org/html/rfc8297) (Hooman Beheshti)
