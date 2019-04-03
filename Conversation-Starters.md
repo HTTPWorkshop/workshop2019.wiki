@@ -34,3 +34,4 @@ If you'd like to schedule one, please prepare a short presentation add a title a
 * [ ] [Response sources](https://docs.google.com/presentation/d/1IS_O2zMCO6huqNOAIubg8OnWTduhNpjP50eYTfqklkc/edit?usp=sharing) (Anne van Kesteren)
 * [ ] [`Sec-Fetch-*` HTTP request headers](https://mikewest.github.io/sec-metadata/) (Mike West)
 * [ ] [Origin Policy](https://wicg.github.io/origin-policy/) (Mike West)
+* [ ] [Early Hints](https://tools.ietf.org/html/rfc8297) (Hooman Beheshti)
