@@ -24,11 +24,11 @@ If you'd like to schedule one, please prepare a short presentation add a title a
 
 ### Headers
 
-* [ ] [`Sec-Fetch-*` HTTP request headers](https://mikewest.github.io/sec-metadata/) (Mike West)
-* [ ] [Origin Policy](https://wicg.github.io/origin-policy/) (Mike West)
-* [ ] [Structured Headers](https://httpwg.org/http-extensions/draft-ietf-httpbis-header-structure.html) (Mark Nottingham)
-* [ ] [Web-compatible header value parsers](https://docs.google.com/presentation/d/15xJvznfvlG6eNiqPMdSkLAp5VAusRGI4JsTX8SdsCCA/edit) (Anne van Kesteren)
-* [ ] [Client Hints](https://httpwg.org/http-extensions/draft-ietf-httpbis-client-hints.html) (Yoav Weiss)
+* [x] [`Sec-Fetch-*` HTTP request headers](https://mikewest.github.io/sec-metadata/) (Mike West)
+* [x] [Origin Policy](https://wicg.github.io/origin-policy/) (Mike West)
+* [x] [Structured Headers](https://httpwg.org/http-extensions/draft-ietf-httpbis-header-structure.html) (Mark Nottingham)
+* [x] [Web-compatible header value parsers](https://docs.google.com/presentation/d/15xJvznfvlG6eNiqPMdSkLAp5VAusRGI4JsTX8SdsCCA/edit) (Anne van Kesteren)
+* [x] [Client Hints](https://httpwg.org/http-extensions/draft-ietf-httpbis-client-hints.html) (Yoav Weiss)
 
 ### Other
 
