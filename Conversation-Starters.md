@@ -32,7 +32,7 @@ If you'd like to schedule one, please prepare a short presentation add a title a
 
 ### Other
 
-* [ ] Partially Reliable HTTP (Roberto Peon)
+* [x] Partially Reliable HTTP (Roberto Peon)
 * [x] [`SEARCH` method](https://asbjornu.github.io/search-method-presentation/) (Asbjørn Ulsberg)
 * [x] VTest - A Low-level HTTP protocol test-tool (Poul-Henning Kamp) https://github.com/vtest/VTest
 * [ ] CDNs (Mark Nottingham)
