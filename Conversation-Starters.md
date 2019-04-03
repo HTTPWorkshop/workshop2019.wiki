@@ -15,7 +15,7 @@ If you'd like to schedule one, please prepare a short presentation add a title a
 ### Breaking out of Request/Response
 
 * [ ] [`Prefer-Push` header](https://asbjornu.github.io/prefer-push-presentation/) (Asbjørn Ulsberg)
-* [ ] WebSocket? (No presentation, Anne van Kesteren)
+* [x] WebSocket? (No presentation, Anne van Kesteren)
 * [x] [hx URIs](https://tools.ietf.org/html/draft-thomson-http-hx-uri) (Martin Thomson)
 * [ ] [Extending H2 for bidirectional messaging](https://www.dropbox.com/s/kqxdd20tludms3o/http_workshop.pdf) (Woo Xie)
 * [ ] [Partial Post Replay](https://github.com/afrind/workshop2019/blob/master/talks/PartialPostReplay.pdf) (Alan Frindell)
