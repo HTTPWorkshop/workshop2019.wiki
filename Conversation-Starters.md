@@ -19,7 +19,7 @@ If you'd like to schedule one, please prepare a short presentation add a title a
 * [x] [hx URIs](https://tools.ietf.org/html/draft-thomson-http-hx-uri) (Martin Thomson)
 * [x] [Extending H2 for bidirectional messaging](https://www.dropbox.com/s/kqxdd20tludms3o/http_workshop.pdf) (Woo Xie)
 * [x] [Partial Post Replay](https://github.com/afrind/workshop2019/blob/master/talks/PartialPostReplay.pdf) (Alan Frindell)
-* [ ] HTTP retries, when and how (Willy Tarreau)
+* [x] HTTP retries, when and how (Willy Tarreau)
 
 ### Other
 
