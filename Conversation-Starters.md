@@ -35,7 +35,7 @@ If you'd like to schedule one, please prepare a short presentation add a title a
 * [x] Partially Reliable HTTP (Roberto Peon)
 * [x] [`SEARCH` method](https://asbjornu.github.io/search-method-presentation/) (Asbjørn Ulsberg)
 * [x] VTest - A Low-level HTTP protocol test-tool (Poul-Henning Kamp) https://github.com/vtest/VTest
-* [ ] CDNs (Mark Nottingham)
-* [ ] Proposal to improve end of stream detection in H2 (Willy Tarreau)
-* [ ] [Response sources](https://docs.google.com/presentation/d/1IS_O2zMCO6huqNOAIubg8OnWTduhNpjP50eYTfqklkc/edit?usp=sharing) (Anne van Kesteren)
-* [ ] [Early Hints](https://tools.ietf.org/html/rfc8297) (Hooman Beheshti)
+* [x] CDNs (Mark Nottingham)
+* [x] Proposal to improve end of stream detection in H2 (Willy Tarreau)
+* [x] [Response sources](https://docs.google.com/presentation/d/1IS_O2zMCO6huqNOAIubg8OnWTduhNpjP50eYTfqklkc/edit?usp=sharing) (Anne van Kesteren)
+* [x] [Early Hints](https://tools.ietf.org/html/rfc8297) (Hooman Beheshti)
