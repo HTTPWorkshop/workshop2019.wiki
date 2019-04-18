@@ -43,6 +43,8 @@ When we asked for the worst thing about the workshop, we got a few "nothing!" an
 
 > For some topics, there was not enough time for discussion.
 
+> Too much divergence between top-layer and bottom-layer discussions.
+
 
 ## The Future of the HTTP Workshop
 
