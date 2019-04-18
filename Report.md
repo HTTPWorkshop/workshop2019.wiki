@@ -11,6 +11,8 @@ As before, our conversations ranged over experiences with HTTP as deployed, curr
 
 The presentations are available, and you can read Daniel Stenberg's summary blog entries for the first day and second day of the workshop.
 
+See Daniel Stenberg's summaries of the discussion ([day 1](https://daniel.haxx.se/blog/2019/04/02/the-http-workshop-2019-begins/), [day 2](https://daniel.haxx.se/blog/2019/04/04/more-amsterdamned-workshop/), [day 3](https://daniel.haxx.se/blog/2019/04/04/workshop-season-4-finale/)), along with the [presentations](https://github.com/HTTPWorkshop/workshop2019/tree/master/talks).
+
 ## Feedback
 
 19 participants responded to a feedback survey. Overall, they felt the workshop was a useful event, with all responses rating at 7 out of 10 or higher:
