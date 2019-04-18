@@ -23,8 +23,6 @@ When asked what the best aspect of the workshop was, we got responses such as:
 
 > Learning from other implementers, and getting a platform to discuss our own ideas.
 
-> Putting faces to the names I’ve seen in RFC’s, drafts and discussions and to finally meet people I’ve interacted with online for almost 20 years.
-
 > We shared lots of recent experience and learned from others, [and] all went back home with new ideas and solutions.
 
 > The discussions around QUIC and HTTP/3 gave me a really good insight into the state of development of those protocols.
