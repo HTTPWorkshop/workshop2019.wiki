@@ -84,7 +84,7 @@ Workshop attendees in 2019 were:
 * Asbjørn Ulsberg	(PayEx)
 * Cory Benfield	(Apple)
 * Craig Taylor	(BBC)
-* Daniel Stenberg	(curl)
+* Daniel Stenberg	(wolfSSL, curl)
 * Darrel Miller	(Microsoft, OpenAPI)
 * Dragana Damjanovic	(Mozilla)
 * Hooman Beheshti	(Fastly)
