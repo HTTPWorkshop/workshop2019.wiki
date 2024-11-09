@@ -9,7 +9,7 @@ Thirty-five people came, representing a variety of HTTP implementations (includi
 
 As before, our conversations ranged over experiences with HTTP as deployed, current standards work and possible future developments.
 
-For details, see the [presentations](https://github.com/HTTPWorkshop/workshop2019/tree/master/talks) along with Daniel Stenberg's summaries of the discussion ([day 1](https://daniel.haxx.se/blog/2019/04/02/the-http-workshop-2019-begins/), [day 2](https://daniel.haxx.se/blog/2019/04/04/more-amsterdamned-workshop/), [day 3](https://daniel.haxx.se/blog/2019/04/04/workshop-season-4-finale/)).
+The presentations are available, and you can read Daniel Stenberg's summary blog entries for the first day and second day of the workshop.
 
 ## Feedback
 
@@ -22,6 +22,8 @@ When asked what the best aspect of the workshop was, we got responses such as:
 > Being able to talk face to face with people I don't normally get to talk to, HTTP implementor and consumers alike.
 
 > Learning from other implementers, and getting a platform to discuss our own ideas.
+
+> Putting faces to the names I’ve seen in RFC’s, drafts and discussions and to finally meet people I’ve interacted with online for almost 20 years.
 
 > We shared lots of recent experience and learned from others, [and] all went back home with new ideas and solutions.
 
@@ -40,8 +42,6 @@ When we asked for the worst thing about the workshop, we got a few "nothing!" an
 > A lot of times the discussions were very narrow and targeted and did not engage a wide audience in the room.
 
 > For some topics, there was not enough time for discussion.
-
-> Too much divergence between top-layer and bottom-layer discussions.
 
 
 ## The Future of the HTTP Workshop
@@ -84,7 +84,7 @@ Workshop attendees in 2019 were:
 * Asbjørn Ulsberg	(PayEx)
 * Cory Benfield	(Apple)
 * Craig Taylor	(BBC)
-* Daniel Stenberg	(wolfSSL, curl)
+* Daniel Stenberg	(curl)
 * Darrel Miller	(Microsoft, OpenAPI)
 * Dragana Damjanovic	(Mozilla)
 * Hooman Beheshti	(Fastly)
